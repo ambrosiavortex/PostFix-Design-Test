@@ -1,0 +1,20 @@
+body{
+    display: flex;
+}
+
+aside{
+    background-color: #FFED89;
+    padding: 10px;
+    height: 100vh;
+    width: 25vh;
+    
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.links{
+    display: flex;
+    flex-direction: column;
+}
